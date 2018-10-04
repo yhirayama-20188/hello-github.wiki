@@ -3,7 +3,7 @@ Welcome to the hello-github wiki!
 ## h2txt
 ### h3txt
 
-[link](https://smp.his-j.com/air/cw/cw_city1.csv)
+[link](https://smp.his-j.com/)
 
 ***
 > sample
