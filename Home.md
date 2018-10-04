@@ -9,3 +9,4 @@ Welcome to the hello-github wiki!
 > sample
 1. sample
 2. sample
+[2つめのwikiページへのリンク](https://github.com/gindet/hello-github/wiki/Home/References)
